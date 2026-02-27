@@ -1,0 +1,72 @@
+---
+// src/components/Navbar.astro
+import { Image } from 'astro:assets';
+import logoSentra from '../assets/logosentra1.png'
+
+const navLinks = [
+    { name: 'Beranda', href: '/' },
+    { name: 'Solusi', href: '#service' },
+    { name: 'Tentang', href: '#about' },
+];
+---
+
+<header class="fixed top-0 w-full z-50 transition-all duration-300" id="main-header">
+    <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="/" class="flex items-center gap-2 group">
+       <Image
+            src={logoSentra}
+            alt="Logo PT Sentra Mitra Teknologi"
+            class="h-14 w-auto object-contain"
+            quality="high"
+       />
+        </a>
+
+        <div class="hidden md:flex items-center text-md gap-8">
+            {navLinks.map(link => (
+                <a href={link.href} class="text-brand-black/70 hover:text-brand-primary font-medium transition-colors">
+                    {link.name}
+                </a>
+            ))}
+            <a href="#contact" class="px-6 py-2 bg-brand-primary text-white rounded-lg font-bold hover:bg-blue-700 transition-all shadow-md active:scale-95">
+                Hubungi Kami
+            </a>
+        </div>
+
+        <button class="md:hidden text-brand-black p-2" id="menu-btn" aria-label="Menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+        </button>
+    </nav>
+
+    <div class="hidden md:hidden bg-brand-main border-t border-gray-100 p-6 space-y-4 shadow-2xl" id="mobile-menu">
+        {navLinks.map(link => (
+            <a href={link.href} class="block text-lg font-semibold text-brand-black hover:text-brand-primary">{link.name}</a>
+        ))}
+        <a href="#contact" class="block text-center py-3 bg-brand-primary text-white rounded-xl font-bold">Hubungi Kami</a>
+    </div>
+</header>
+
+<script>
+    const header = document.getElementById('main-header');
+    const navContainer = document.getElementById('nav-container');
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    // Logic Scroll: Berubah transparan ke Glassmorphism
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 20) {
+            header?.classList.add('bg-brand-main/80', 'backdrop-blur-md', 'shadow-sm', 'border-gray-100');
+            navContainer?.classList.remove('py-4');
+            navContainer?.classList.add('py-3');
+        } else {
+            header?.classList.remove('bg-brand-main/80', 'backdrop-blur-md', 'shadow-sm', 'border-gray-100');
+            navContainer?.classList.remove('py-3');
+            navContainer?.classList.add('py-4');
+        }
+    });
+
+    // Toggle Mobile Menu
+    menuBtn?.addEventListener('click', () => {
+        mobileMenu?.classList.toggle('hidden');
+    });
+</script>

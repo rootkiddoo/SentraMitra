@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+    --color-brand-primary: #0071BC;
+    --color-brand-secondary: #CFE8FF;
+    --color-brand-accent: #7ED957;
+
+    --color-brand-main: #FFFFFF;
+    --color-brand-black: #000000;
+    --color-brand-light: #F3F4F6;
+
+    --font-sans: "Poppins", sans-serif, ui-sans-serif, system-ui;
+}

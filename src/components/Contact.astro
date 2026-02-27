@@ -1,0 +1,109 @@
+---
+// src/components/Contact.astro
+---
+
+<section id="contact" class="py-24 bg-brand-light relative overflow-hidden">
+    <div class="absolute bottom-0 left-0 w-64 h-64 bg-brand-primary/5 rounded-full blur-3xl -translate-x-1/2 translate-y-1/2"></div>
+
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+        <div class="grid lg:grid-cols-2 gap-16 items-start">
+            
+            <div class="space-y-8">
+                <div>
+                    <h2 class="text-brand-primary font-bold text-sm uppercase tracking-[0.3em] mb-3">Contact Us</h2>
+                    <h3 class="text-3xl md:text-4xl font-extrabold text-brand-black leading-tight">
+                        Siap Mengamankan <br/> Aset Strategis Anda?
+                    </h3>
+                    <p class="text-brand-black/60 mt-6 text-lg">
+                        Konsultasikan kebutuhan smart security dan AI solutions Anda dengan tim ahli kami. Kami berikan solusi presisi sesuai skala bisnis Anda.
+                    </div>
+
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <div class="w-12 h-12 bg-white rounded-2xl shadow-sm flex items-center justify-center shrink-0 border border-brand-primary/10">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-brand-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="font-bold text-brand-black">Kantor Pusat</p>
+                            <p class="text-sm text-brand-black/60 leading-relaxed">
+                                Ruko CBD Palm Blok B1 No.25, Pegadungan, <br/>
+                                Kalideres, Jakarta Barat - DKI Jakarta
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <div class="w-12 h-12 bg-white rounded-2xl shadow-sm flex items-center justify-center shrink-0 border border-brand-primary/10">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-brand-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="font-bold text-brand-black">Email Business</p>
+                            <p class="text-sm text-brand-black/60">info@sentramitrateknologi.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 md:p-10 rounded-3xl shadow-2xl border border-gray-100">
+                <form id="contact-form" class="space-y-5">
+                    <div class="grid md:grid-cols-2 gap-5">
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase tracking-widest text-brand-black/40 ml-1">Nama Lengkap</label>
+                            <input type="text" id="name" required class="border w-full px-5 py-4 bg-brand-light border-transparent rounded-xl focus:bg-white focus:border-brand-primary focus:ring-0 transition-all outline-none" placeholder="John Doe">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase tracking-widest text-brand-black/40 ml-1">Nama Instansi</label>
+                            <input type="text" id="company" class="border w-full px-5 py-4 bg-brand-light border-transparent rounded-xl focus:bg-white focus:border-brand-primary focus:ring-0 transition-all outline-none" placeholder="PT. Sukses Bersama">
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-widest text-brand-black/40 ml-1">Pilih Solusi</label>
+                        <select id="service-type" class="border w-full px-5 py-4 bg-brand-light border-transparent rounded-xl focus:bg-white focus:border-brand-primary focus:ring-0 transition-all outline-none appearance-none">
+                            <option>Intelligence Video Surveillance</option>
+                            <option>Smart Traffic System</option>
+                            <option>Banking Security Solution</option>
+                            <option>Smart Monitoring</option>
+                        </select>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-widest text-brand-black/40 ml-1">Pesan / Kebutuhan</label>
+                        <textarea id="message" rows="4" required class="border w-full px-5 py-4 bg-brand-light border-transparent rounded-xl focus:bg-white focus:border-brand-primary focus:ring-0 transition-all outline-none resize-none" placeholder="Ceritakan kebutuhan sistem Anda..."></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 bg-brand-primary text-white font-bold rounded-xl shadow-lg shadow-brand-primary/30 hover:bg-blue-700 hover:-translate-y-1 transition-all active:scale-95 flex items-center justify-center gap-3 mt-4">
+                        <span>Kirim Permintaan Konsultasi</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script>
+    const form = document.getElementById('contact-form');
+    
+    form?.addEventListener('submit', (e) => {
+        e.preventDefault();
+                
+        const name = (document.getElementById('name') as HTMLInputElement).value;
+        const company = (document.getElementById('company') as HTMLInputElement).value;
+        const service = (document.getElementById('service-type') as HTMLSelectElement).value;
+        const message = (document.getElementById('message') as HTMLTextAreaElement).value;
+                
+        const waText = `Halo PT Sentra Mitra Teknologi, saya ${name} dari ${company}. Saya tertarik dengan solusi ${service}. %0A%0APesan: ${message}`;
+        const waNumber = "62812345678910";
+        
+        window.open(`https://wa.me/${waNumber}?text=${waText}`, '_blank');
+    });
+</script>

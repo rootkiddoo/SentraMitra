@@ -1,0 +1,68 @@
+---
+// src/components/Footer.astro
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="bg-brand-black text-brand-main py-16 mt-20 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div class="space-y-4">
+            <h2 class="text-xl font-bold tracking-tight">
+                PT SENTRA <span class="text-brand-primary">MITRA</span> TEKNOLOGI
+            </h2>
+            <p class="text-brand-main/60 text-sm leading-relaxed max-w-xs">
+                Solusi Smart Security System & AI terdepan untuk perlindungan aset dan efisiensi operasional masa depan.
+            </p>
+        </div>
+
+        <div>
+            <h3 class="font-bold text-brand-primary mb-6 uppercase text-sm tracking-widest">Navigasi</h3>
+            <ul class="space-y-3 text-sm text-brand-main/70">
+                <li><a href="/" class="hover:text-brand-primary transition-colors">Beranda</a></li>
+                <li><a href="#service" class="hover:text-brand-primary transition-colors">Solusi AI</a></li>
+                <li><a href="#about" class="hover:text-brand-primary transition-colors">Tentang Kami</a></li>
+                <li><a href="#contact" class="hover:text-brand-primary transition-colors">Kontak</a></li>
+            </ul>
+        </div>
+
+        <div>
+    <h3 class="font-bold text-brand-primary mb-6 uppercase text-sm tracking-[0.2em]">Hubungi Kami</h3>
+    <div class="space-y-5 text-sm">
+        <div class="flex items-start gap-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-brand-primary shrink-0 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            <p class="text-brand-main/80 leading-relaxed max-w-65">
+                <span class="text-brand-main font-semibold block mb-1">Lokasi :</span>
+                Ruko CBD Palm Blok B1 No.25,<br/> Pegadungan, 
+                Kalideres, Jakarta Barat - DKI Jakarta
+            </p>
+        </div>
+
+        <div class="flex items-center gap-4 group">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-brand-primary shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+            <a href="mailto:info@sentramitrateknologi.com" class="text-brand-main/80 group-hover:text-brand-primary transition-colors">
+                info@sentramitrateknologi.com
+            </a>
+        </div>
+
+        <div class="flex items-center gap-4 group">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-brand-primary shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+            </svg>
+            <a href="https://wa.me/62812345678910" target="_blank" class="text-brand-main/80 group-hover:text-brand-primary transition-colors font-medium">
+                +62 812 3456 78910
+            </a>
+        </div>
+    </div>
+    </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-white/5 text-center">
+        <p class="text-brand-main/30 text-xs">
+            &copy; {currentYear} PT Sentra Mitra Teknologi. All rights reserved.
+        </p>
+    </div>
+</footer>
