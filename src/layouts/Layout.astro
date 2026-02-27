@@ -2,6 +2,7 @@
 // src/layouts/Layout.astro
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro'; // Import Footer
+import SpeedInsights from '@vercel/speed-insights/astro';
 import '../styles/global.css';
 
 const { title } = Astro.props;
@@ -17,5 +18,7 @@ const { title } = Astro.props;
     <body class="bg-brand-main font-sans antialiased text-brand-black m-0 p-0">
         <Navbar />
         <slot /> 
-        <Footer /> </body>
+        <Footer />
+        <SpeedInsights />
+    </body>
 </html>
